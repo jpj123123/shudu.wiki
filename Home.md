@@ -10,4 +10,4 @@ Welcome to the shudu wiki!
 
 
 
-[一个连接](https://github.com/jpj123123/shudu/wiki/Home/sub_2)
+[一个连接](https://github.com/jpj123123/shudu/wiki/sub_2)
