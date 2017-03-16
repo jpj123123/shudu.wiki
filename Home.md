@@ -1,2 +1,9 @@
 Welcome to the shudu wiki!
+
 - wiki测试
+
+加一个表格 
+
+| 数据 | 类型 |
+| ----- | ----- |
+| 张三 | 男人 |
